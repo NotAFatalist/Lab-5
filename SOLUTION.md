@@ -1,4 +1,4 @@
-# Лабораторная работа №5. Работа с регулярными выражениями
+﻿# Лабораторная работа №5. Работа с регулярными выражениями
 
 **Вариант 10.** Студент: Дейнекин Эльдар.
 Учебный репозиторий ITMOPython-2022, каталог `labs/Lab-5`.
@@ -145,7 +145,7 @@ TASK2_PX_VALUE = re.compile(
 
 ```powershell
 # интерпретатор из задания
-$py = "C:\Users\Lenovo\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
+$py = "python "
 
 # все задания подряд
 & $py lr5_10.py
